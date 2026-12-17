@@ -14,6 +14,7 @@
 | `03` | Two Sum | Arrays & Hashing (`HashMap Locker`) | `O(n²)` TLE → `O(n)` Time \| `O(n)` Space | [`day-03-two-sum`](./day-03-two-sum) |
 | `04` | Group Anagrams | Arrays & Hashing (`26-Slot Fingerprint`) | `O(m·n log n)` Sort → `O(m·n)` Time \| `O(m·n)` Space | [`day-04-group-anagrams`](./day-04-group-anagrams) |
 | `05` | Top K Frequent Elements | Arrays & Hashing (`Bucket Sort`) | `O(n log n)` Sort → `O(n)` Time \| `O(n)` Space | [`day-05-top-k-frequent`](./day-05-top-k-frequent) |
+| `06` | Product of Array Except Self | Arrays & Hashing (`Prefix x Suffix`) | `O(n²)` / No `/` → `O(n)` Time \| `O(1)` Space | [`day-06-product-except-self`](./day-06-product-except-self) |
 
 ---
 
@@ -22,8 +23,8 @@
 ### Level 1 — Foundations
 | # | Pattern | Status |
 | :---: | :--- | :--- |
-| 1 | **Arrays & Hashing** | 🟢 Active ([Day 01](./day-01-contains-duplicate), [Day 02](./day-02-valid-anagram), [Day 03](./day-03-two-sum), [Day 04](./day-04-group-anagrams), [Day 05](./day-05-top-k-frequent)) |
-| 2 | **Two Pointers** | ⏳ Coming Soon |
+| 1 | **Arrays & Hashing** | ✅ Complete ([Day 01](./day-01-contains-duplicate), [Day 02](./day-02-valid-anagram), [Day 03](./day-03-two-sum), [Day 04](./day-04-group-anagrams), [Day 05](./day-05-top-k-frequent), [Day 06](./day-06-product-except-self)) |
+| 2 | **Two Pointers** | 🟢 Up Next (Day 07) |
 | 3 | **Sliding Window** | ⏳ Coming Soon |
 | 4 | **Stack** | ⏳ Coming Soon |
 | 5 | **Binary Search** | ⏳ Coming Soon |
